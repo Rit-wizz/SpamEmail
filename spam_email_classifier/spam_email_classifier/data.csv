@@ -1,0 +1,21 @@
+text,label
+"Congratulations! You won a free prize. Claim now!",spam
+"Win cash now! Click here to claim your reward",spam
+"Limited offer! Buy now and get 50 percent off",spam
+"Free entry in our weekly competition",spam
+"Congratulations, you have won a lottery",spam
+"Get a free gift card today",spam
+"Urgent! Your account has been selected for a reward",spam
+"Earn money from home with no experience",spam
+"Claim your exclusive free offer now",spam
+"Click here to get your free vacation",spam
+"Meeting scheduled for tomorrow at 10 AM",ham
+"Please find attached the project report",ham
+"Can we discuss the assignment today?",ham
+"Your appointment is confirmed for Monday",ham
+"Thank you for your email. I will respond soon",ham
+"Please send me the updated document",ham
+"The team meeting has been moved to Friday",ham
+"Your order has been shipped successfully",ham
+"Let's have lunch together tomorrow",ham
+"Please review the attached presentation",ham
